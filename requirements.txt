@@ -1,0 +1,4 @@
+Pillow>=8.0
+psutil>=5.9
+pyserial>=3.5
+# GTK3 / PyGObject and fontconfig: install from your Linux distribution.

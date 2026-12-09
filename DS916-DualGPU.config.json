@@ -1,0 +1,16 @@
+{
+  "ComPort": "auto",
+  "Orientation": "landscape",
+  "RotationDegrees": 90,
+  "RefreshMilliseconds": 167,
+  "JpegQuality": 88,
+  "Theme": {
+    "Background": "#050505",
+    "Panel": "#121212",
+    "Accent": "#FFC400",
+    "Gpu0": "#FFD54A",
+    "Gpu1": "#FF9D00",
+    "Text": "#FFF7D1",
+    "Muted": "#A89D78"
+  }
+}

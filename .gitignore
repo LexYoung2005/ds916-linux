@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+dist/
+ds916-background.gif
+active-theme.json
+draft-theme.json
+previous-theme.json
+status.json
